@@ -73,6 +73,7 @@ Todo está en **`content/portfolio.json`**. No hace falta tocar la animación.
 
 Cada cambio que se guarda en la rama `main` de GitHub actualiza el sitio solo, en uno o dos minutos (`.github/workflows/publicar.yml`). Si algo del contenido está mal, el sitio queda como estaba y GitHub avisa.
 
+- En **Settings → Pages → Source** tiene que estar elegido **GitHub Actions**.
 - `"estado": "publicado"` hace visible un trabajo. `"borrador"` lo saca del sitio sin borrarlo.
 - `"oculta": true` en una pieza la saca del sitio y la deja en la vista previa.
 - El repositorio es público: lo que esté en borrador no sale en el sitio, pero sí se puede ver entrando a GitHub.
