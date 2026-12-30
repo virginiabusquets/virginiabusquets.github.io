@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-recorrido-virginia-busquets",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "ver": "node scripts/ver.mjs",
+    "revisar": "node scripts/revisar.mjs",
+    "vista-previa": "node scripts/armar.mjs vista-previa",
+    "publicar": "node scripts/armar.mjs publicar"
+  }
+}

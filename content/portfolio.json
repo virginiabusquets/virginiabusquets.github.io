@@ -1,0 +1,492 @@
+{
+  "sitio": {
+    "nombre": "Virginia Busquets",
+    "tituloPestana": "Virginia Busquets · Portfolio creativo",
+    "descripcion": "Portfolio de Virginia Busquets: redacción publicitaria, branding, social media e ideas propias.",
+    "url": "https://virginiabusquets.github.io/",
+    "imagenAlCompartir": "compartir.jpg"
+  },
+  "colores": {
+    "fondo": "#171321",
+    "profundo": "#332141",
+    "luz": "#B994DC",
+    "texto": "#F3EEFA"
+  },
+  "tiempos": {
+    "_ayuda": "En milisegundos. Más grande = más lento.",
+    "saludo": 2100,
+    "salto": 300,
+    "entrarALaLuz": 1000,
+    "relatoBase": 1300,
+    "relatoPorLetra": 42,
+    "enfoqueDelTexto": 450,
+    "remateDeLaGuia": 2200,
+    "salidaDelTunel": 1500,
+    "pinchazo": 340,
+    "entrarAlArea": 950,
+    "abrirProyecto": 1050,
+    "volver": 750
+  },
+  "menu": {
+    "recorrido": "Recorrido",
+    "proyectos": "Proyectos",
+    "contacto": "Contacto"
+  },
+  "inicio": {
+    "saludo": "Hola! Soy Vir!",
+    "invitacion": "Acompañame en mi recorrido creativo",
+    "boton": "Entrar al portfolio"
+  },
+  "tunel": {
+    "_ayuda": "Lo que va entre [corchetes] sale en negrita.",
+    "frases": [
+      "Ya soy [(casi) licenciada en publicidad]",
+      "Estoy a meses de defender mi tesis sobre [branded entertainment en CheNetflix]",
+      "Y con ese trabajo me di cuenta de cuánto me apasiona el [entretenimiento de marcas]",
+      "A la par, me fui formando con cursos de [copywriting, social media management y marketing digital.]"
+    ],
+    "remate": "Tranqui que ya llegamos"
+  },
+  "contacto": {
+    "titulo": "Hablemos",
+    "correo": "virginiabusquetswork@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/virginia-busquets-b07857296/",
+    "cv": "CV-Virginia-Busquets.pdf"
+  },
+  "proyectosTitulo": "Chusmeá el área que más te guste",
+  "areaVacia": "Todavía no hay trabajos publicados en esta área.",
+  "areas": [
+    {
+      "id": "redaccion-publicitaria",
+      "nombre": "Redacción publicitaria",
+      "color": "#BF8C9F"
+    },
+    {
+      "id": "branding",
+      "nombre": "Branding",
+      "color": "#8CA99D",
+      "subtitulo": "Proyectos realizados como pasante de Estudio Creativo Pizca"
+    },
+    {
+      "id": "social-media",
+      "nombre": "Social Media",
+      "color": "#8E9FBE"
+    },
+    {
+      "id": "ideas-4am",
+      "nombre": "Ideas que se me ocurrieron a las 4 a. m.",
+      "color": "#BAA271",
+      "tituloInterior": "a veces me gusta experimentar con photoshop"
+    }
+  ],
+  "proyectos": [
+    {
+      "id": "suena-bien-con-brahma",
+      "areaId": "redaccion-publicitaria",
+      "titulo": "Suena Bien con Brahma - Effie College 2024",
+      "orden": 1,
+      "estado": "publicado",
+      "miniatura": "miniatura.webp",
+      "miniaturaAlt": "Lata de Brahma",
+      "concepto": "Suena bien con Brahma",
+      "bajada": null,
+      "portada": "concept-board.webp",
+      "portadaAlt": "Concept board de la campaña Suena bien con Brahma, con la lata en el centro, la estrategia a la izquierda y las piezas a la derecha",
+      "tema": {
+        "fondo": "#6F2618",
+        "texto": "#FFF6EA",
+        "acento": "#E7202E",
+        "fuente": {
+          "nombre": "Oswald",
+          "archivo": "oswald.woff2",
+          "mayusculas": true
+        }
+      },
+      "objetivo": "La música ya era parte del ADN de Brahma. El reto era redoblar la apuesta: desarrollar una nueva idea capaz de seguir conectando con los jóvenes, sin perder autenticidad ni consistencia de marca.",
+      "idea": "“Suena bien con Brahma” nace de una verdad simple: con amigos, música y una Brahma bien helada, el plan siempre suena mejor. Una idea que entiende los códigos de los jóvenes y resignifica el disfrute desde un lugar real, espontáneo y accesible, donde pasarla bien no debería sentirse fuera de alcance.\n\nA partir de este concepto, se desarrolló una campaña 360° para hacer vivir la idea en cada experiencia y punto de contacto de la marca.",
+      "tipoProyecto": null,
+      "aporte": null,
+      "creditos": null,
+      "piezas": [
+        {
+          "tipo": "video",
+          "archivo": "video.mp4",
+          "alt": "Videocaso de la campaña Suena bien con Brahma",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "2336/1080",
+          "poster": "video-poster.webp"
+        }
+      ],
+      "portadaProporcion": "16/9",
+      "piezasTitulo": "Videocaso de la campaña"
+    },
+    {
+      "id": "operacion-salvavianda",
+      "areaId": "redaccion-publicitaria",
+      "titulo": "Operación Salvavianda - Concurso Molinos Innova 2026",
+      "orden": 2,
+      "estado": "publicado",
+      "miniatura": "miniatura.webp",
+      "miniaturaAlt": "Cara de Mamá Lucchetti con la frase La que te salva las papas",
+      "concepto": "Operación Salvavianda",
+      "bajada": "La que te salva las papas",
+      "portada": "concept-board.webp",
+      "portadaAlt": "Concept board de Operación Salvavianda, con Mamá Lucchetti en el centro, la estrategia a la izquierda y el kit, la góndola y las redes a la derecha",
+      "tema": {
+        "fondo": "#EDEAEB",
+        "texto": "#3B3335",
+        "titulo": "#D91E2A",
+        "acento": "#E7202E",
+        "fuente": {
+          "nombre": "Grandstander",
+          "archivo": "grandstander.woff2",
+          "mayusculas": true
+        }
+      },
+      "objetivo": "Convertir a Molinos en una marca que entiende y acompaña a madres y padres en su rutina diaria, dándoles una mano a la hora de decidir: ¿qué vamos a comer hoy?\n\nDe este modo, acerca a las familias una alternativa práctica, accesible y sana, sin resignar calidad.",
+      "idea": "Una campaña de cobranding que reúne a Exquisita, Gallo Snacks, Lucchetti y Matarazzo para ofrecer una solución práctica a una de las misiones más repetidas de la rutina familiar: resolver qué comerán los chicos en el desayuno, el almuerzo y la merienda.\n\nEl concepto nace porque el kit no pretende salvarles el día entero a los padres, sino una parte concreta que suele convertirse en una carrera contra el reloj: la vianda escolar.\n\nLa comunicación 360° tendrá como eje a Mamá Lucchetti, una madre que ya lo vivió todo y que llega dispuesta a “salvarles las papas” a otros padres que atraviesan la misma situación.",
+      "tipoProyecto": null,
+      "aporte": null,
+      "creditos": null,
+      "piezas": [],
+      "portadaProporcion": "16/9"
+    },
+    {
+      "id": "entre-falla",
+      "areaId": "branding",
+      "titulo": "Entre Falla",
+      "orden": 1,
+      "estado": "publicado",
+      "miniatura": "miniatura.webp",
+      "miniaturaAlt": "Bolsa de papel de Entre Falla con dos personajes que toman café y la frase corta con un par de cosas (ricas)",
+      "concepto": "Un lugar donde pasan cosas",
+      "conceptoTexto": "En Catamarca, la ciudad se mueve distinto.\nTiene otro ritmo. Más humano. Más cercano. Más vivo.\n\nEntre una salida en bici, una reunión improvisada o un café antes de seguir el día, aparece Entre Falla: un espacio donde la rutina cambia de ritmo sin detenerse.\n\nAcá la gente entra, sale, se cruza, vuelve. Siempre hay una charla empezando, alguien llegando o algo nuevo pasando.\n\nPorque Entre Falla es más que una cafetería.\nEs el lugar de una primera cita, de una charla importante o de una salida con amigos que se volvió anécdota.\n\nEntre Falla es testigo de todos esos momentos que forman parte de nuestro día y de nuestra vida. Y entonces, la parada para tomarse un café es más que una simple parada.\n\nEs un espacio donde las personas, las historias y la ciudad están en constante circulación.\nUn lugar donde (definitivamente) pasan cosas.",
+      "bajada": null,
+      "portada": "concept-board.webp",
+      "portadaAlt": "Concept board de Entre Falla con el logotipo en el centro, la paleta de colores, las ilustraciones y las piezas",
+      "portadaProporcion": "16/9",
+      "tema": {
+        "fondo": "#DCDDD8",
+        "texto": "#2A2A2C",
+        "titulo": "#A34112",
+        "acento": "#E6A142",
+        "fuente": {
+          "nombre": "Urbanist",
+          "archivo": "urbanist.woff2"
+        }
+      },
+      "objetivo": null,
+      "idea": null,
+      "tipoProyecto": null,
+      "aporte": null,
+      "creditos": null,
+      "piezas": [
+        {
+          "tipo": "imagen",
+          "archivo": "pedalea.webp",
+          "alt": "Gráfica con la frase Pedaleá, sumá km y canjealos por cafecitos",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "1487/2000"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "chin-chin.webp",
+          "alt": "Gráfica con dos cafés que brindan y la frase chin chin por ese parcial aprobado",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "1492/2000"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "charlas.webp",
+          "alt": "Gráfica con dos amigas que se ríen en una mesa y la frase Acá arrancan las (mejores) charlas",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "1408/1997"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "mesa.webp",
+          "alt": "Gráfica con una mesa en la vereda y la frase Si esta mesa hablara, contaría (mil) anécdotas",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "1639/2000"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "cortadito.webp",
+          "alt": "Vaso turquesa de Entre Falla junto a la frase El cortadito que te alegra el día (y la semana)",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "1920/1357"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "portavasos.webp",
+          "alt": "Portavasos de cartón con la frase un lugar donde pasan cosas (lindas) y dos vasos de Entre Falla",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "1333/2000"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "remera.webp",
+          "alt": "Remera del equipo con la frase En este lugar siempre pasan cosas (lindas)",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "1555/2000"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "bolsa.webp",
+          "alt": "Bolsa de papel amarilla con el logotipo, dos personajes y la frase corta con un par de cosas (ricas)",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "1920/1542"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "afiche.webp",
+          "alt": "Afiche con fotos de personas que toman café y la frase A veces, la vida se trata simplemente de esto",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "1333/2000"
+        }
+      ]
+    },
+    {
+      "id": "feeling-air",
+      "areaId": "branding",
+      "titulo": "Feeling Air",
+      "orden": 2,
+      "estado": "publicado",
+      "miniatura": "miniatura.webp",
+      "miniaturaAlt": "Cartel de Feeling Air en la calle con la frase Llegar a destino sin escalas, sin estrés también es un lujo",
+      "concepto": "El lujo de elegir cómo volar",
+      "conceptoTexto": "Conceptualización e identidad visual para la empresa de vuelos privados de Argentina “Feeling Air”. Partiendo del concepto “El lujo de elegir cómo volar”, se realizaron las piezas gráficas.\n\nSe utilizó como isotipo la golondrina: un ave asociada a las buenas noticias, la confianza y la estabilidad. Si bien es pequeña, es inteligente y precisa; su fuerza reside en la capacidad.\n\nEste concepto se vincula directamente con la marca, cuyo diferencial no está en el avión propiamente dicho, sino en los detalles que construyen la experiencia.",
+      "bajada": null,
+      "portada": "logotipo.webp",
+      "portadaAlt": "Logotipo de Feeling Air, una golondrina sobre el nombre, con el ala de un avión y nubes de fondo",
+      "portadaProporcion": "1/1",
+      "portadaTamano": "media",
+      "tema": {
+        "fondo": "#1F314B",
+        "texto": "#F3EFE6",
+        "acento": "#CC6732",
+        "fuente": {
+          "nombre": "Federo",
+          "archivo": "federo.woff2"
+        }
+      },
+      "objetivo": null,
+      "idea": null,
+      "tipoProyecto": null,
+      "aporte": null,
+      "creditos": null,
+      "piezas": [
+        {
+          "tipo": "imagen",
+          "archivo": "via-publica.webp",
+          "alt": "Cartel en la calle con una pareja en un avión privado y la frase Llegar a destino sin escalas, sin estrés también es un lujo",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "2000/1500"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "tarjetas.webp",
+          "alt": "Tarjetas personales azules con el logotipo y la golondrina",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "2000/1500"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "web.webp",
+          "alt": "Notebook con la web de Feeling Air y la frase Que tu próximo brindis sea en un destino soñado",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "2000/1500"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "credenciales.webp",
+          "alt": "Dos credenciales azules con la golondrina y la frase The best way to get there",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "2000/1500"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "vaso.webp",
+          "alt": "Vaso de café azul con la golondrina",
+          "pie": null,
+          "tamano": "media",
+          "proporcion": "2000/1500"
+        }
+      ]
+    },
+    {
+      "id": "vivila-con-mapsound",
+      "areaId": "social-media",
+      "titulo": "Vivila con Mapsound - Proyecto del curso de social media management de ISTMO SCHOOL",
+      "orden": 1,
+      "estado": "publicado",
+      "miniatura": "miniatura.webp",
+      "miniaturaAlt": "Vivila con Mapsound, con un músico de perfil que levanta el brazo",
+      "concepto": "Vivila con Mapsound",
+      "bajada": null,
+      "portada": "00-titulo.webp",
+      "portadaAlt": "Placa de título: Vivila con Mapsound, con un músico de perfil que levanta el brazo",
+      "portadaEncabezado": true,
+      "tema": {
+        "fondo": "#2D2E2B",
+        "texto": "#FFFFFF",
+        "titulo": "#F4622F",
+        "acento": "#8C52FF",
+        "fuente": {
+          "nombre": "Anton",
+          "archivo": "anton.woff2",
+          "mayusculas": true
+        }
+      },
+      "objetivo": "Para el Lollapalooza 2026, Mapsound quiere dejar de ser un medio más que cubre el festival y convertirse en la narrativa oficial no oficial: el lugar donde la gente vive el festival antes, durante y después, de una forma más humana, estética y cultural que los medios masivos.",
+      "idea": "Cuando vamos a un festival, la música es la excusa; lo que realmente buscamos es sentir que compartimos con otrxs una experiencia inolvidable y única, que vamos a querer volver a repetir.",
+      "tipoProyecto": null,
+      "aporte": null,
+      "creditos": null,
+      "piezas": [
+        {
+          "tipo": "imagen",
+          "archivo": "1-objetivo.webp",
+          "alt": "Placa de la campaña digital Vivila con Mapsound con el objetivo",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "16/9"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "2-insights.webp",
+          "alt": "Placa de insights, con un músico que canta y toca la guitarra",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "16/9"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "3-carrusel.webp",
+          "alt": "Cuatro placas de un carrusel de Instagram con momentos de un festival",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "16/9"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "4-stories.webp",
+          "alt": "Cuatro stories: una plantilla sobre artistas, dos encuestas y una trivia",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "16/9"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "5-tiktok-pre-lolla.webp",
+          "alt": "Dos videos de referencia de filtros de TikTok para rankear artistas",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "16/9"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "6-durante-el-lolla.webp",
+          "alt": "Dos videos de referencia de juegos con ruleta frente al público",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "16/9"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "7-entrevistas.webp",
+          "alt": "Video de referencia de una entrevista en Lollapalooza",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "16/9"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "8-piezas-ugc.webp",
+          "alt": "Video de referencia de una creadora de contenido en un festival",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "16/9"
+        },
+        {
+          "tipo": "imagen",
+          "archivo": "9-para-x.webp",
+          "alt": "Placa con las propuestas para X",
+          "pie": null,
+          "tamano": "completa",
+          "proporcion": "16/9"
+        }
+      ],
+      "portadaProporcion": "1878/1080",
+      "miniaturaProporcion": "1400/805"
+    },
+    {
+      "id": "found-heaven",
+      "areaId": "ideas-4am",
+      "formato": "afiche",
+      "titulo": "Found Heaven",
+      "orden": 1,
+      "estado": "publicado",
+      "miniatura": "miniatura.webp",
+      "miniaturaAlt": "Afiche en amarillo y negro para Found Heaven, de Conan Gray, con dos retratos en trama de puntos y estrellas de fondo",
+      "miniaturaProporcion": "1500/2000",
+      "portada": "afiche.webp",
+      "portadaAlt": "Afiche en amarillo y negro para Found Heaven, de Conan Gray, con dos retratos en trama de puntos y estrellas de fondo",
+      "portadaProporcion": "1500/2000",
+      "tema": {
+        "fondo": "#3A2C0E",
+        "texto": "#F3EEFA"
+      }
+    },
+    {
+      "id": "little-door",
+      "areaId": "ideas-4am",
+      "formato": "afiche",
+      "titulo": "Don’t go through the little door",
+      "orden": 2,
+      "estado": "publicado",
+      "miniatura": "miniatura.webp",
+      "miniaturaAlt": "Afiche de Coraline con la frase Don’t go through the little door y las siluetas de una nena y un gato que caminan dentro de un remolino verde",
+      "miniaturaProporcion": "839/1080",
+      "portada": "afiche.webp",
+      "portadaAlt": "Afiche de Coraline con la frase Don’t go through the little door y las siluetas de una nena y un gato que caminan dentro de un remolino verde",
+      "portadaProporcion": "839/1080",
+      "tema": {
+        "fondo": "#12302A",
+        "texto": "#F3EEFA"
+      }
+    },
+    {
+      "id": "running-up-that-hill",
+      "areaId": "ideas-4am",
+      "formato": "afiche",
+      "titulo": "Running up that hill",
+      "orden": 3,
+      "estado": "publicado",
+      "miniatura": "miniatura.webp",
+      "miniaturaAlt": "Afiche de Stranger Things en rojo y violeta con la frase Running up that hill, un personaje con los ojos vendados y un rayo",
+      "miniaturaProporcion": "1494/2000",
+      "portada": "afiche.webp",
+      "portadaAlt": "Afiche de Stranger Things en rojo y violeta con la frase Running up that hill, un personaje con los ojos vendados y un rayo",
+      "portadaProporcion": "1494/2000",
+      "tema": {
+        "fondo": "#3B1030",
+        "texto": "#F3EEFA"
+      }
+    }
+  ]
+}
